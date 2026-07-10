@@ -492,13 +492,7 @@ Admin dashboard provides:
 - Advanced admin dashboard
 - Docker containerization
 
----
 
-# 📸 Screenshots
-
-(Add application screenshots here)
-
----
 
 # 👨‍💻 Developer
 
